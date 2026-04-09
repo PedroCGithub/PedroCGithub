@@ -5,11 +5,11 @@
 
 -->
 - Living in São Paulo, Brazil 🇧🇷
-- 19 years old
+- 20 years old
 - Studying Computer Science at Mackenzie University
 - Data programmer and always studying some technology
-- Interested in Python, R, Tableau  stuff
+- Interested in Python, Kotlin, C stuff
 
 ## 
-- 💼 I'm looking for an internship
+- 💼 Working in Itaú - Internship
 - 📫 How to reach me: pedro.casas.pequeno.junior@gmail.com
