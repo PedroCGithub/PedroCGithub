@@ -12,4 +12,4 @@
 
 ## 
 - 💼 Working in Itaú - Internship
-- 📫 How to reach me: pedro.casas.pequeno.junior@gmail.com
+- 📫 How to reach me: pedro.casas.pequeno@gmail.com
