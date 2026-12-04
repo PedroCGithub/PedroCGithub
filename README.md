@@ -7,7 +7,7 @@
 - Living in São Paulo, Brazil 🇧🇷
 - 20 years old
 - Studying Computer Science at Mackenzie University
-- Data programmer and always studying some technology
+- Interest in the fields of data and software development and always studying some technology
 - Interested in Python, Kotlin, C stuff
 
 ## 
